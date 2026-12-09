@@ -1,8 +1,8 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.11",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.11/doku-1.11.apk",
-    "sha256":  "696a83b8690cb7a2cc7ee7299c96740a003f11d23393a264bb95a25a71c4b18c",
-    "changelog":  "Karten-Elemente auf dem Handy leichter treffbar (größere Touch-Flächen)",
-    "pflicht":  false
+    "versionCode":  14,
+    "versionName":  "1.12",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.12/doku-1.12.apk",
+    "sha256":  "2ac17a6dd81170edb09a64ef15e8a972b82bc207bcf9f7d881b8b7196d8bd440",
+    "changelog":  "Wichtiges Sicherheits-Update: Fotos werden mit dem Geräte-Login hochgeladen. Bitte installieren.",
+    "pflicht":  true
 }
