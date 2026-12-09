@@ -1,8 +1,8 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.12",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.12/doku-1.12.apk",
-    "sha256":  "2ac17a6dd81170edb09a64ef15e8a972b82bc207bcf9f7d881b8b7196d8bd440",
-    "changelog":  "Wichtiges Sicherheits-Update: Fotos werden mit dem Geräte-Login hochgeladen. Bitte installieren.",
+    "versionCode":  16,
+    "versionName":  "1.13",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.13/doku-1.13.apk",
+    "sha256":  "85d1d19f4f263359864686e041df0177a01396b33c5330aca2ce69ce89887b5b",
+    "changelog":  "Wichtiges Update: Fotos bei Mängeln gehen nicht mehr verloren. Bitte installieren.",
     "pflicht":  true
 }
