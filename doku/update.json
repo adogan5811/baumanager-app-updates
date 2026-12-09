@@ -1,8 +1,8 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.13",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.13/doku-1.13.apk",
-    "sha256":  "85d1d19f4f263359864686e041df0177a01396b33c5330aca2ce69ce89887b5b",
-    "changelog":  "Wichtiges Update: Fotos bei Mängeln gehen nicht mehr verloren. Bitte installieren.",
+    "versionCode":  17,
+    "versionName":  "1.14",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.14/doku-1.14.apk",
+    "sha256":  "80554eb4a625b777cb4b9d2179869fdcdf70b3fc0aedaf65064264e6496d6555",
+    "changelog":  "Wichtiges Update: Fotos bei Mängeln gehen nicht mehr verloren, und im Büro gelöschte Mängel verschwinden auch aus der App. Bitte installieren.",
     "pflicht":  true
 }
