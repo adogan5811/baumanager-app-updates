@@ -1,8 +1,8 @@
 {
-    "versionCode":  19,
-    "versionName":  "1.16",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.16/doku-1.16.apk",
-    "sha256":  "82a192bf2a194fa7c36b5664c68fd573b33b7de328cd7cd8c8e44adbbf53c467",
-    "changelog":  "Abgelehnte Fotos: Die Rückmeldung wird erst erledigt, wenn das Ersatzfoto hochgeladen ist – auch ohne Netz geht nichts verloren.",
+    "versionCode":  20,
+    "versionName":  "1.17",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.17/doku-1.17.apk",
+    "sha256":  "038e95deffba9cd8aaa900c62f4d8daaa73cb952585d413cc0e8e3a315872aa0",
+    "changelog":  "Hausanschluss als Laufzettel (Fotos, Lufttest, Länge), Messen mit Bauleiter-Prüfung, Kontakt mit Direktanruf und Anrufprotokoll, Rohrfarbe: geplante Farbe bestätigen",
     "pflicht":  true
 }
