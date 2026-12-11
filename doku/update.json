@@ -1,8 +1,8 @@
 {
-    "versionCode":  17,
-    "versionName":  "1.14",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.14/doku-1.14.apk",
-    "sha256":  "80554eb4a625b777cb4b9d2179869fdcdf70b3fc0aedaf65064264e6496d6555",
-    "changelog":  "Wichtiges Update: Fotos bei Mängeln gehen nicht mehr verloren, und im Büro gelöschte Mängel verschwinden auch aus der App. Bitte installieren.",
+    "versionCode":  18,
+    "versionName":  "1.15",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.15/doku-1.15.apk",
+    "sha256":  "adf55b0774a00fb59f398fe12a8aec8d249714408d353dedfdd528c21ed1b3c5",
+    "changelog":  "Neue Übersicht beim Start: abgelehnte Fotos, Foto-Aufgaben, deine Kolonne und Fahrzeuge auf einen Blick. Fotos auch aus dem Album hochladen.",
     "pflicht":  true
 }
