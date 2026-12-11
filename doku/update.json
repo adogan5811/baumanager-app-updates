@@ -1,8 +1,8 @@
 {
-    "versionCode":  18,
-    "versionName":  "1.15",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.15/doku-1.15.apk",
-    "sha256":  "adf55b0774a00fb59f398fe12a8aec8d249714408d353dedfdd528c21ed1b3c5",
-    "changelog":  "Neue Übersicht beim Start: abgelehnte Fotos, Foto-Aufgaben, deine Kolonne und Fahrzeuge auf einen Blick. Fotos auch aus dem Album hochladen.",
+    "versionCode":  19,
+    "versionName":  "1.16",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.16/doku-1.16.apk",
+    "sha256":  "82a192bf2a194fa7c36b5664c68fd573b33b7de328cd7cd8c8e44adbbf53c467",
+    "changelog":  "Abgelehnte Fotos: Die Rückmeldung wird erst erledigt, wenn das Ersatzfoto hochgeladen ist – auch ohne Netz geht nichts verloren.",
     "pflicht":  true
 }
