@@ -1,8 +1,8 @@
 {
-    "versionCode":  21,
-    "versionName":  "1.18",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.18/doku-1.18.apk",
-    "sha256":  "6fdfdbd73bc8b342776637ce6ce43e436c811b3f3769edb2c44580d683d483e5",
-    "changelog":  "Anrufe aus der App erscheinen im Web unter Telefonberichte (mit Dauer, abgenommen, Eigentümer, Adresse und Standort)",
+    "versionCode":  22,
+    "versionName":  "1.19",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.19/doku-1.19.apk",
+    "sha256":  "2018c4c113e46319ef38e9f3ca591ffef16b0c8884514c29b5a16ca99bd22f72",
+    "changelog":  "Abrechnung in der App: Punkte, Hausanschlüsse abhaken, Trassen mit Abschnitten. Hausanschluss messen: nach jedem Teilstück gebunden/ungebunden. Neue kleine Karte am Hausanschluss zeigt die Richtung zum Verteiler.",
     "pflicht":  true
 }
