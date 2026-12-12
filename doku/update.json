@@ -1,8 +1,8 @@
 {
-    "versionCode":  20,
-    "versionName":  "1.17",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.17/doku-1.17.apk",
-    "sha256":  "038e95deffba9cd8aaa900c62f4d8daaa73cb952585d413cc0e8e3a315872aa0",
-    "changelog":  "Hausanschluss als Laufzettel (Fotos, Lufttest, Länge), Messen mit Bauleiter-Prüfung, Kontakt mit Direktanruf und Anrufprotokoll, Rohrfarbe: geplante Farbe bestätigen",
+    "versionCode":  21,
+    "versionName":  "1.18",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.18/doku-1.18.apk",
+    "sha256":  "6fdfdbd73bc8b342776637ce6ce43e436c811b3f3769edb2c44580d683d483e5",
+    "changelog":  "Anrufe aus der App erscheinen im Web unter Telefonberichte (mit Dauer, abgenommen, Eigentümer, Adresse und Standort)",
     "pflicht":  true
 }
