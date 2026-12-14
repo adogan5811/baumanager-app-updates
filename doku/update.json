@@ -1,8 +1,8 @@
 {
-    "versionCode":  23,
-    "versionName":  "1.20",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.20/doku-1.20.apk",
-    "sha256":  "64ee994bfef3bca653092d349f90dd4cc84b20483741220127da5f62eea01c97",
-    "changelog":  "Längstrasse: Fotos nach Straße filtern. Abrechnung: Regelgraben je Abschnitt, glattere Trassen-Aufzeichnung, Punkt-Foto im Vollbild; Abrechnung nur noch für den Bauleiter. Viele kleine Verbesserungen.",
+    "versionCode":  24,
+    "versionName":  "1.21",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.21/doku-1.21.apk",
+    "sha256":  "46d109a5ef23524d782d94765e5eef161d84fd085589399be8bc6edd89aa11a0",
+    "changelog":  "Hausanschluss: Weg zum Verteiler wie im Web (entlang der Trasse, ohne Trasse gestrichelt), vorläufige Verteiler werden angezeigt. Abrechnung: Regelgraben aus den Stammdaten als Vorschlag.",
     "pflicht":  true
 }
