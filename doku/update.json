@@ -1,8 +1,8 @@
 {
-    "versionCode":  25,
-    "versionName":  "1.22",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.22/doku-1.22.apk",
-    "sha256":  "4afe1f4000de454c76b5b0e057b032388411c46e8eb556bd722b5d5b22332b9c",
-    "changelog":  "Hausanschluss: Adressen, die nicht mehr in der Adressliste stehen, werden durchgestrichen gezeigt und zählen nicht mehr mit.",
+    "versionCode":  26,
+    "versionName":  "1.23",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.23/doku-1.23.apk",
+    "sha256":  "6affd5a1065430dda951d3adc24b119a1a4025221c6f4fd20e856a9e2d069587",
+    "changelog":  "Termine der Kolonne auf der Übersicht und als Liste mit Tagesleiste; Störungen rot mit Blitz, auch im Adressblatt.",
     "pflicht":  true
 }
