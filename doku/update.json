@@ -1,8 +1,8 @@
 {
-    "versionCode":  30,
-    "versionName":  "1.27",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.27/doku-1.27.apk",
-    "sha256":  "172b1109eadfe24afe54983180cd150d1c9243439c643425043f93c864362428",
-    "changelog":  "Abmelden sicherer: gesperrt, solange noch etwas nicht hochgeladen ist (auch Messungen und abgelehnte Einträge). Abgemeldete Handys zeigen die Anmelde-Seite, gesperrte den Sperr-Bildschirm.",
+    "versionCode":  31,
+    "versionName":  "1.28",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.28/doku-1.28.apk",
+    "sha256":  "d8b763af5bb86b4c611e825055c4f2fb8def2a5ad299995da8e61c0c275d183e",
+    "changelog":  "Flacherer Kopf auf allen Seiten. Abmelden- und Tiefbau-Knopf: beim Halten füllt sich der Knopf und das Handy vibriert stärker, beim Loslassen hört es sofort auf. Ohne Kolonne zeigt die Übersicht einen klaren Hinweis.",
     "pflicht":  true
 }
