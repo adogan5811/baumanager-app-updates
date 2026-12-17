@@ -1,8 +1,8 @@
 {
-    "versionCode":  27,
-    "versionName":  "1.24",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.24/doku-1.24.apk",
-    "sha256":  "6a215a70060b8e12c92fd7f77e204f5de762d7bf0480ebfcafea94375b15c05e",
-    "changelog":  "Tiefbau fertig selbst melden (gedrückt halten), Länge schon vorher messen, Störung nur rot solange offen",
+    "versionCode":  28,
+    "versionName":  "1.25",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.25/doku-1.25.apk",
+    "sha256":  "fd19f5be10307f22b9dc9313a6ee975d8df14fef5ad1bb2edb560d05449cea98",
+    "changelog":  "Foto-Knopf im Adressblatt wird beim Scrollen klein und verdeckt ",
     "pflicht":  true
 }
