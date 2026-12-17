@@ -1,8 +1,8 @@
 {
-    "versionCode":  28,
-    "versionName":  "1.25",
-    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.25/doku-1.25.apk",
-    "sha256":  "fd19f5be10307f22b9dc9313a6ee975d8df14fef5ad1bb2edb560d05449cea98",
-    "changelog":  "Foto-Knopf im Adressblatt wird beim Scrollen klein und verdeckt ",
+    "versionCode":  29,
+    "versionName":  "1.26",
+    "apkUrl":  "https://github.com/adogan5811/baumanager-app-updates/releases/download/doku-v1.26/doku-1.26.apk",
+    "sha256":  "01acff04e98cdbfa32935d8eb354dcbf33dec0651cc9ebb7c9350c2b71fb0580",
+    "changelog":  "Abmelden in den Einstellungen (gedrückt halten). Klare Meldung bei falschem oder gesperrtem Schlüssel. Listen enden nicht mehr unter dem Navigationsbalken. QR-Scanner hochkant.",
     "pflicht":  true
 }
